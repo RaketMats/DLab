@@ -50,6 +50,12 @@ tbd
 - Software development is often run by a project and a team of developers and sometimes other roles. This depends on the scope and size of project and budget. Software products are based on software so developers are needed. There is always als  
 - Sometimes organisations tend to add 'IT Architecture' but this is a broad term, and different roles are often hard to describe, addresses many different areas and also hard to get to work effectively. This is partly because architecture tends to be more of linear work and that it also addresses 'aligning business with IT', i.e. a vertical flow of work, and with a set of viewpoints from business, technological, security and some times usability perspective.- 
 
+## Insight: Digital products need to be built according to their specific material
+In the same way as a boat is built with wood, digital products are built with software and these materials have their specific qualities. Wood have fibers, comes in different types suitable for being used in water and so on. Software has the main characteristics of object orientation and systems theory.
+
+tbd copy work done into here.
+
+
 ## Insight: Structured work vs a kind of flipped perspective
 Planning does not work for complex problem. 
 Solution: Instead, continously examine via a 'takt'-concept and according to the tools called 'apothegmtatas'
