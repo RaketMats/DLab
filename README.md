@@ -8,29 +8,48 @@ Development of software products is surprisingly hard. This place is a lab and w
 - To suggest a way of addressing, mitigating, or solving the problem.
 - To describe how and what is needed to validate the suggested solution.
 - Running experiments, discussing a suggestion, building a mockup or POC
--
--   and to , discovering methods and tools and publishing the result. Most of these insights and their solutions are nothing new, but oftentimes existing ways need a revisit with new insights, and a slight remake to become more workable.  
 The aim is that this shall result in working solutions, methods, tools and skills that helps improving the development of software products.
+The rest of this readme is a collection of insights and work according to above. When it grows to large it will be split into sections.
 
-# Insight: Software products need a definition here
-The term 'Software Product' means any kind of application, script, embedded product or other type comprehensible. It can be a short script, or a large micro service cloud based web application, or a smaller desktop application or a hardware synthesizer. It is anything that is used to solve some kind of problem for a user, often/always involving some kind of business model, commercial or free or for personal use it will always cost something, money, time, effort, resources. The software part means that this product somehow involves development of software, in some kind of programming language and platform, including the work and effort of finding out what to do, plan this work and validate the result. 
+# Disclaimers
+About pronouns. Most of this text is written without pronouns but sometimes 'we' is used and with this is meant the people collaborating and agreein upon, or disagreeing upon what is written.
+
+# Insight: Software products need a definition
+In this context, the term 'Software Product' means any kind of application, script, embedded product or other type comprehensible. It can be a short script, or a large micro service cloud based web application, or a smaller desktop application or a hardware synthesizer. It is anything that is used to solve some kind of problem for a user, often/always involving some kind of business model, commercial or free or for personal use it will always cost something, money, time, effort, resources. The software part means that this product somehow involves development of software, in some kind of programming language and platform, including the work and effort of finding out what to do, plan this work and validate the result. 
 
 # Insight: Software development work need to be done in a different way than project work and product planning, even in agile form probably
 ## Problem definition
 This is because software development is inherently complex and need to be addressed with probe/sense, evaluating and judgement, and in a discovery mode.   
 Project work, product planning and marketing tends to be more of a complicated work and therefore more linear, and somehow more predictable.  Even agile work tends to leave discovery when one or more teams are involved, becoming more of a ocmplicated problem to solve.  
 ## Could a solution look like this
-The suggested method to address this is to start realising the differences and try to separate project work from software development. There are some practical tools described further down(tbd) but otherwise, to understand and how to addres sdifferent types of problems, see 'Cynefin', Snowden D(2011). How to create a work situation, or design situation, see 'Design Instability', Stolterman and Obrenovic(2016) and also 'Design Things', Telier(2011). Both these books describe the nature of complex work and how to create 'design situations', i.e. work setups for exploratory, discovery type of work.
+The suggested method to address this is to start realising the differences and try to separate project work from software development. There will hopefully be some practical tools described further down(tbd) but otherwise, to understand and how to addres sdifferent types of problems, see 'Cynefin', Snowden D(2011). How to create a work situation, or design situation, see 'Design Instability', Stolterman and Obrenovic(2016) and also 'Design Things', Telier(2011). Both these books describe the nature of complex work and how to create 'design situations', i.e. work setups for exploratory, discovery type of work.
+## How can this be validated
+The criterias for this is tbd. It can be assumed that the problem definition needs further refinement, based on efforts to validate. Experiments could probably be quite simple, just taking some examples from the literature.
 
-# Insight: Software development tends to have to few roles
+# Insight: Software development tends to have too few roles
 ## The Problem Seem To Be
 Software teams seems to be staffed by developers, sometimes a lead developer and depending on organsational culture, UX/Service Desingers and/or architect roles. Then again organsational maturity, an established test organisation. The problem however seems to be that proejct and organisations does not always seem to have all these roles in pladce. And if, these roles have difficutlties working effectively togehter. Naturally it depneds on project and organisational size and scope of project, but even in large organisations these discrepancies tend to appear. 
 
-development is often about a skilled team of developers, often some kind of lead developer and about finding out what a problem is, form some kind of user and then build a solution, often with a need to be commercially viable, and in need of support and further development. This means that there is a lot of different things that need to be done. Finding out what to do, plan work, build, test, sell and support. Focusing on the deveopment part Users In small projects this can be covered by few people that
-Software development is often run by a project and a team of developers and sometimes other roles. This depends on the scope and size of project and budget. Software products are based on software so developers are needed. There is always als  
-Sometimes organisations tend to add 'IT Architecture' but this is a broad term, and different roles are often hard to describe, addresses many different areas and also hard to get to work effectively. This is partly because architecture tends to be more of linear work and that it also addresses 'aligning business with IT', i.e. a vertical flow of work, and with a set of viewpoints from business, technological, security and some times usability perspective. 
+## Could a solution look like this
+tbd
+
 ## A suggested solution
-Here we jump directly to the solution and the problem need to be more clearly defined and the insight validated. But, it is an assumption that developers and architect roles are not enough, 
+tbd
+
+## Conversation and Comments
+- Development is often about a skilled team of developers, often collectively skilled to address what is needed.
+- Often one or more of the developers take the role as lead developers, focusing on technical issues, on architectural or validation.
+- Sometimes the team add an architect, requirement specialist, UX or Service designer. This is mostly a good thing but complexity within the project increase, collaboration rules are needed, 
+- Development is about finding out what a problem is, form some kind of user and then build a solution, often with a need to be commercially viable, and in need of support and further development. This means that there is a lot of different things that need to be done.
+- In small projects this can be covered by few people that
+- Software development is often run by a project and a team of developers and sometimes other roles. This depends on the scope and size of project and budget. Software products are based on software so developers are needed. There is always als  
+- Sometimes organisations tend to add 'IT Architecture' but this is a broad term, and different roles are often hard to describe, addresses many different areas and also hard to get to work effectively. This is partly because architecture tends to be more of linear work and that it also addresses 'aligning business with IT', i.e. a vertical flow of work, and with a set of viewpoints from business, technological, security and some times usability perspective.- 
+
+# Insight: Customers do not always understand what they need - The team does not understand what customers want and need
+tbd
+
+# Insight: Organisations have different types
+According to 
 # References
 Adams, J(2019): __Conceptual Blockbusting__, Basic Books; 5th edition  
 Aurelius(2025): __aureliuslab.com__, Aureliuslab LLC  
