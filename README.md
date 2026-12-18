@@ -14,6 +14,7 @@ The assumption is that working with what the problem really is a large, even the
 ## End result
 The assumption is also that working in this way, is the most important part. Often there is no clear solution, things just kind of resolve, for the moment, then the situation changes, team is re-forming, etc. and then the cycle of working this way continues to address the new circumstances givning new insights. The way of thinking and doing at the same time is the most important.  
 This is therefore not a place for products or tools, some will emerge, some already have and will be published here shortly. But, the main gain is working this way.
+So, this does not describe a method, the work here shows the method which will have the basics listed above but depending on, in varying amount. This means that the insights, possible solutions are not the most important - the way of working is. A practical way from a mindset of curiosity, discovery and a will to improve the work with development of software products.
 
 # Disclaimers
 About pronouns. Most of this text is written without pronouns but sometimes 'we' is used and with this is meant the people collaborating and agreein upon, or disagreeing upon what is written.
