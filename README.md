@@ -10,7 +10,10 @@ Development of software products is surprisingly hard. This place is a lab and w
 - Running experiments, discussing a suggestion, building a mockup or POC
 The aim is that this shall result in working solutions, methods, tools and skills that helps improving the development of software products.
 The rest of this readme is a collection of insights and work according to above. When it grows to large it will be split into sections.
-The assumption is that working with what the problem really is a large, even the largest part of solving the problem. Being able to quickly suggest solutions, together with understanding the problem is effective. Also working on how to validate also gives insight both to what the problem and a possible solution is. This is based upon 'validated learning'(Eric Ries) and there are some tools (not yet described but working name 'Pigalle' and 'Indigo')
+The assumption is that working with what the problem really is a large, even the largest part of solving the problem. Being able to quickly suggest solutions, together with understanding the problem is effective. Also working on how to validate also gives insight both to what the problem and a possible solution is. This is based upon 'validated learning'(Eric Ries) and there are some tools (not yet described but working name 'Pigalle' and 'Indigo').
+## End result
+The assumption is also that working in this way, is the most important part. Often there is no clear solution, things just kind of resolve, for the moment, then the situation changes, team is re-forming, etc. and then the cycle of working this way continues to address the new circumstances givning new insights. The way of thinking and doing at the same time is the most important.  
+This is therefore not a place for products or tools, some will emerge, some already have and will be published here shortly. But, the main gain is working this way.
 
 # Disclaimers
 About pronouns. Most of this text is written without pronouns but sometimes 'we' is used and with this is meant the people collaborating and agreein upon, or disagreeing upon what is written.
