@@ -16,6 +16,8 @@ The assumption is also that working in this way, is the most important part. Oft
 This is therefore not a place for products or tools, some will emerge, some already have and will be published here shortly. But, the main gain is working this way.
 So, this does not describe a method, the work here shows the method which will have the basics listed above but depending on, in varying amount. This means that the insights, possible solutions are not the most important - the way of working is. A practical way from a mindset of curiosity, discovery and a will to improve the work with development of software products.
 
+All assumptions, with their insights and definitions need to find solutions that are tested against the assumption to see if they validate. If so, they should be put to practical use in digitla product development, earning money for the practitioner and value for the customer.
+
 ## Disclaimers
 About pronouns. Most of this text is written without pronouns but sometimes 'we' is used and with this is meant the people collaborating and agreein upon, or disagreeing upon what is written.
 
@@ -38,7 +40,7 @@ Software teams seems to be staffed by developers, sometimes a lead developer and
 ### Could a solution look like this
 tbd
 
-### A suggested solution
+### How to validate
 tbd
 
 ### Conversation and Comments
@@ -55,14 +57,29 @@ In the same way as a boat is built with wood, digital products are built with so
 
 tbd copy work done into here.
 
+## Insight: The material used to build digital applications has certain qualities and characteristics which can be learned
+The digital material consists of independing objects, that interact into system. Seen from another angle, these objects represent a domain and a way to manipulate it through distinct use cases. It is also of a static order, in the form of classes building information structures, with terms, roles. It is then used via objects  and since this is what user uses these are what realises use cases, not static classes. This is an assumption that need to be further described and ways to learn how to build digital products iwth this knowledge about the material, is one problem definition.
+
+### Problem definition
+The characteristics need to be understood, then ways of working accoding to them need to be found. This will result in better knowledge, better products, more products that are right and more right producst.
+
+## Insight
+another assumption is that these systems of objects form larger structures, first understood by Fayole, Taylor and ohters during the Industrial revolutoin, and that systems development picked up the object oriented way of thinking much later. therefore, these systems of objects are recursive and they are holographic. This means that a low level atomic object performing a disk operation is in essence the same as an organisational unit with regulations on how to perform document management. I.e. the low level operations are reflected, recursively into the business organsiation and governance and all levels in between. It is also holographic meaning that something of the organisaiton exists and can be viewed, albeit with much less granularity, in a low level object. This also is an assumption and how to use this, if true/ideal is to be validated.
+
+## Insight
+From this also stems that architect roles need to be much more broader. It is not possilbe to just design a software architecture since this is a reflection, recursively represented all the way up to organisaition level, brand and purpose of the business. The 'ankarbilden' from IASA is therefore somewhat flawed, meaning that a single person must act in all architect roles, or several persons in differnet roles must address the entire application. This also is an assumption that need to be validated and if true/ideal, can be put to use for purposeful and meaningful work.
+
+
+
 
 ## Insight: Structured work vs a kind of flipped perspective
 Planning does not work for complex problem. 
 Solution: Instead, continously examine via a 'takt'-concept and according to the tools called 'apothegmtatas'
 
 ## Insight: Education, training in a 'virtue' way
-This is about the way ancient greek virtues worked. Via 'apothegmatas' which are a kind of small often formed like short stories, texts that are used to build awareness.  
-tbd.
+This is about the way ancient greek virtues worked. Via small texts or graphics with short stories, texts that are used to build awareness. The insight is that learning something, reading a book or an article then needs some way of learning it as a habit. Agile uses ceremonies to some extent for learning. An assumption is however that it can be used using these kind of tools
+### Can a solution look like this
+tbd but link to 'Analog helpers'
 
 
 ## Insight: Customers do not always understand what they need - The team does not understand what customers want and need
@@ -75,6 +92,8 @@ According to Westrum organisations can be hierarchial, pathological or generativ
 tbd but communication, organsiational change. A maintenance type of organisation can never become a developing(hierarchical vs generative) see 'The Other Side of Innovation'. and practical exaamples are Google Alphabet-organisation.
 
 # Domain Specific Work
+We assume that from the above, the Flipped way of working, using discovery e.g. via Pigalles etc. and if it is true that the digital material matters and can be understood and bent to will, then we can move on to practical solutions. First preingest as a collection of Snowman objects that form a greater whole. Then a conceptual understanding and gestalt of material to be preserved.
+
 ## Insight: Digital Preservation and Preingest Pipeline need to be addressed in an object orientation way
 The insight is that preingest, the work to prepare information to be preserved in an e-archive, is done in stages. These stages both reflect the domain, which are what PAIMAS specification says, about accept, quarantine, extract etc. These are done via different applications but also according to workflow descriptions, by different roles, and governed by local and national/international regulations.
 ### The Problem Definition 
