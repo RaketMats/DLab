@@ -10,6 +10,7 @@ Development of software products is surprisingly hard. This place is a lab and w
 - Running experiments, discussing a suggestion, building a mockup or POC
 The aim is that this shall result in working solutions, methods, tools and skills that helps improving the development of software products.
 The rest of this readme is a collection of insights and work according to above. When it grows to large it will be split into sections.
+The assumption is that working with what the problem really is a large, even the largest part of solving the problem. Being able to quickly suggest solutions, together with understanding the problem is effective. Also working on how to validate also gives insight both to what the problem and a possible solution is. This is based upon 'validated learning'(Eric Ries) and there are some tools (not yet described but working name 'Pigalle' and 'Indigo')
 
 # Disclaimers
 About pronouns. Most of this text is written without pronouns but sometimes 'we' is used and with this is meant the people collaborating and agreein upon, or disagreeing upon what is written.
@@ -46,10 +47,15 @@ tbd
 - Sometimes organisations tend to add 'IT Architecture' but this is a broad term, and different roles are often hard to describe, addresses many different areas and also hard to get to work effectively. This is partly because architecture tends to be more of linear work and that it also addresses 'aligning business with IT', i.e. a vertical flow of work, and with a set of viewpoints from business, technological, security and some times usability perspective.- 
 
 # Insight: Customers do not always understand what they need - The team does not understand what customers want and need
-tbd
+tbd but e.g. 'gap between Business and IT'
 
-# Insight: Organisations have different types
-According to 
+# Insight: Organisations have different types and that affect development work
+According to Westrum organisations can be hierarchial, pathological or generative. Often in combination. The insight is that hierarchial organisations are bad at development work but good at maintenance, and that this is the result of previous development work and culture. And that pathological organisations seem to happen when there is a lack of governance, or a culture of e.g. 'cargo cult', lack of follow up etc. The end result are several, amongst them that architects tend to sit in the Ivory Tower. Or that 'inquisitions' tend to form, i.e. people takes the role of investigating and critizing other people and their work.
+
+## Solution
+tbd but communication, organsiational change. A maintenance type of organisation can never become a developing(hierarchical vs generative) see 'The Other Side of Innovation'. and practical exaamples are Google Alphabet-organisation.
+
+
 # References
 Adams, J(2019): __Conceptual Blockbusting__, Basic Books; 5th edition  
 Aurelius(2025): __aureliuslab.com__, Aureliuslab LLC  
