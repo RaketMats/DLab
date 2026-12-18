@@ -49,6 +49,15 @@ tbd
 - Software development is often run by a project and a team of developers and sometimes other roles. This depends on the scope and size of project and budget. Software products are based on software so developers are needed. There is always als  
 - Sometimes organisations tend to add 'IT Architecture' but this is a broad term, and different roles are often hard to describe, addresses many different areas and also hard to get to work effectively. This is partly because architecture tends to be more of linear work and that it also addresses 'aligning business with IT', i.e. a vertical flow of work, and with a set of viewpoints from business, technological, security and some times usability perspective.- 
 
+# Insight: Structured work vs a kind of flipped perspective
+Planning does not work for complex problem. 
+Solution: Instead, continously examine via a 'takt'-concept and according to the tools called 'apothegmtatas'
+
+# Insight: Education, training in a 'virtue' way
+This is about the way ancient greek virtues worked. Via 'apothegmatas' which are a kind of small often formed like short stories, texts that are used to build awareness.  
+tbd.
+
+
 # Insight: Customers do not always understand what they need - The team does not understand what customers want and need
 tbd but e.g. 'gap between Business and IT'
 
