@@ -10,7 +10,14 @@ The aim is to do this in a design driven way. The suggested way of working is:
 - To describe how and what is needed to validate the suggested solution.
 - Running experiments, discussing a suggestion, building a mockup or POC
 ### The overall assumption is a more design driven approach
-The overall assumption is that organisations tend to follow certain ways of working according to how they are organised, their purpose, the specific domain and other aspects. It is kind of Conways Law and specifically Westrum and other organisaitonsl models. The remedy is therefore probably, this is the basic assumption, that it is not possible to change an organsation, only a completely new can be formed to some certain will and ideas. It is not rehab, but habituation, i.e. strengthening what is already existing and
+The overall assumption is that organisations tend to follow certain ways of working according to how they are organised, their purpose, the specific domain and other aspects. It is kind of Conways Law and specifically Westrum and other organisaitonsl models. The remedy is therefore probably, this is the basic assumption, that it is not possible to change an organsation, only a completely new can be formed to some certain will and ideas. It is not rehab, but habituation, i.e. strengthening what is already existing and strengthening people via tools based upon methods which builds upon mindsets.  
+
+### Assumption from the realm of digital product development
+It is an assumption that several capabilities, or competences are needed: System development, IT Architecture, Designerly way of working in the form of UX and/or Service Design, Agile way of working. This is addressed further in the assumptions explored here, such as 'the Digital Material' and so on.
+
+## Excluded and outer boundary of this work
+This work covers the design situation. Not project work, not organisational changes even if this is affected.
+
 ### The aim
 The aim is that this shall result in working solutions, methods, tools and skills that helps improving the development of software products.
 The rest of this readme is a collection of insights and work according to above. When it grows to large it will be split into sections.
