@@ -1,13 +1,17 @@
-# YLab
+# DLab
 Addressing the Insight that Software Product Design and Development is Surprisingly Hard  
 
 ## tl;dr
-Development of software products is surprisingly hard. This place is a lab and workshop for addressing some of the quirks that tend to do this kind of work so challenging. The aim is to do this in a design driven way. The suggested way of working is:
+Development of software products is surprisingly hard. This place is a lab and workshop for addressing some of the quirks that tend to do this kind of work so challenging. The basic assumption is that a designerly way of working is needed, and that this is not possible to fully imiplement in almost all organisations, but it shall be possible to do in small steps and/or in certain areas, for certain competencies, roles, persons.  
+The aim is to do this in a design driven way. The suggested way of working is:
 - Collect and capture insights.
 - To more clearly describe and define what the problem really is.
 - To suggest a way of addressing, mitigating, or solving the problem.
 - To describe how and what is needed to validate the suggested solution.
 - Running experiments, discussing a suggestion, building a mockup or POC
+### The overall assumption is a more design driven approach
+The overall assumption is that organisations tend to follow certain ways of working according to how they are organised, their purpose, the specific domain and other aspects. It is kind of Conways Law and specifically Westrum and other organisaitonsl models. The remedy is therefore probably, this is the basic assumption, that it is not possible to change an organsation, only a completely new can be formed to some certain will and ideas. It is not rehab, but habituation, i.e. strengthening what is already existing and
+### The aim
 The aim is that this shall result in working solutions, methods, tools and skills that helps improving the development of software products.
 The rest of this readme is a collection of insights and work according to above. When it grows to large it will be split into sections.
 The assumption is that working with what the problem really is a large, even the largest part of solving the problem. Being able to quickly suggest solutions, together with understanding the problem is effective. Also working on how to validate also gives insight both to what the problem and a possible solution is. This is based upon 'validated learning'(Eric Ries) and there are some tools (not yet described but working name 'Pigalle' and 'Indigo').
@@ -21,12 +25,21 @@ All assumptions, with their insights and definitions need to find solutions that
 ## Disclaimers
 About pronouns. Most of this text is written without pronouns but sometimes 'we' is used and with this is meant the people collaborating and agreein upon, or disagreeing upon what is written.
 
+## Insight and Assumption: A more designerly way of working is needed
+This is the basic assumption. It is not possible to implement fully or directly, instead the aim here is to find what will work and for what parts and how can it be put into practice.
+### Can it look like this
+Create a design situation, (see Design Thing) but that co-exists with existing silos, 'um-managed whitespace'-type that cause exclusion and inquisitions and eddies and currents in the organisastional workflow that tends to grab power, using lack of structure. Instead strenghten individual roles and persons, help them build practice using tools that builds upon methods coming from mindsets. It is also about physical form, both in methods, physical models, maquettes and white-models and other types, but also physical spaces to exist and co-work togehter, countering large workplaces, lots of floors where a team sits at one place and an architect on another floor, and also work-form, pick from the agile movement to get continuity, raditation, low effort ways of keeping a design conversation going instead of being dicrete with meetings once a week or less. 
+
+## Insight and Assumption: An understanding of the digital material
+See below and copy here, since this is a basic understanding...
+
+
 ## Insight: Software products need a definition
 In this context, the term 'Software Product' means any kind of application, script, embedded product or other type comprehensible. It can be a short script, or a large micro service cloud based web application, or a smaller desktop application or a hardware synthesizer. It is anything that is used to solve some kind of problem for a user, often/always involving some kind of business model, commercial or free or for personal use it will always cost something, money, time, effort, resources. The software part means that this product somehow involves development of software, in some kind of programming language and platform, including the work and effort of finding out what to do, plan this work and validate the result. 
 
 ## Insight: Software development work need to be done in a different way than project work and product planning, even in agile form probably
 ### Problem definition
-This is because software development is inherently complex and need to be addressed with probe/sense, evaluating and judgement, and in a discovery mode.   
+This is because software development is inherently complex and need to be addressed with probe/sense, evaluating and judgement, and in a discovery mode. This is also because of the assumption that a more design driven approach is needed, since design manage a complex world, whereas project and marketing and other capabilities are of a much more complicated, linear and possible to analyse type of work.  
 Project work, product planning and marketing tends to be more of a complicated work and therefore more linear, and somehow more predictable.  Even agile work tends to leave discovery when one or more teams are involved, becoming more of a ocmplicated problem to solve.  
 ## Could a solution look like this
 The suggested method to address this is to start realising the differences and try to separate project work from software development. There will hopefully be some practical tools described further down(tbd) but otherwise, to understand and how to addres sdifferent types of problems, see 'Cynefin', Snowden D(2011). How to create a work situation, or design situation, see 'Design Instability', Stolterman and Obrenovic(2016) and also 'Design Things', Telier(2011). Both these books describe the nature of complex work and how to create 'design situations', i.e. work setups for exploratory, discovery type of work.
